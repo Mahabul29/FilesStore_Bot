@@ -1,0 +1,5 @@
+kurigram>=2.2,<3
+TgCrypto>=1.2.5
+pymongo>=4.13,<5
+dnspython
+aiohttp>=3.9,<4
